@@ -1,5 +1,3 @@
-# exp_4_characteristics_of_directional_coupler
-
 # Experiment 4 — Directional Coupler Characteristics
 
 ---
@@ -70,7 +68,8 @@ Directivity (dB) = P3-P4
 
 ## Observation
 
-*(Include your own calculation relevant to the experiment.)*
+<img width="662" height="1280" alt="WhatsApp Image 2026-12-12 at 09 02 08" src="https://github.com/user-attachments/assets/f37a159e-40f7-4594-aa74-fd3b7f6d41cf" />
+<img width="1280" height="444" alt="WhatsApp Image 2026-12-12 at 09 02 32" src="https://github.com/user-attachments/assets/e3c54630-e96a-4d52-863a-e1441ca70686" />
 
 
 ## Precautions
@@ -83,4 +82,4 @@ Directivity (dB) = P3-P4
 
 ## Conclusion
 
-*(Write your own.)*
+The characteristics of the multi-hole directional coupler were studied at an operating frequency of $9.45\text{ GHz}$.The Insertion Loss of the primary line was found to be $1.3\text{ dB}$, indicating low forward attenuation across the main waveguide guide path.The Coupling Factor was determined to be $10.1\text{ dB}$, verifying that the component behaves nominally as a $10\text{ dB}$ directional coupler.The Isolation was measured as $37.7\text{ dB}$, showing high power rejection at the isolated arm.The Directivity of the coupler was evaluated to be $27.6\text{ dB}$, confirming effective discrimination between forward-traveling and reverse-traveling microwave signals.
